@@ -1,39 +1,58 @@
 {
   "apps": [
     {
+      "id": "robloxvn",
+      "name": "Roblox VN",
+      "packageName": "com.roblox.client.vnggames",
+      "versionName": "2.749.1427",
+      "versionCode": 24086,
+      "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/robloxvn-1.0/RobloxVN.apkm",
+      "type": "apkm",
+      "typeApp": "games",
+      "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/robloxVNIcon.png"
+    },
+    {
       "id": "robloxglobal",
       "name": "Roblox Global",
+      "packageName": "com.roblox.client",
       "versionName": "2.749.1427",
       "versionCode": 24086,
       "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/robloxglobal-v1.0/Roblox.apk",
       "type": "apk",
+      "typeApp": "games",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/Roblox_icon.png"
     },
     {
       "id": "mtmanager",
       "name": "MT Manager",
+      "packageName": "bin.mt.plus",
       "versionName": "2.26.8",
       "versionCode": 26081193,
       "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/mtmanager-v1.0/MT2.26.9.apk",
       "type": "apk",
+      "typeApp": "tools",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/MTManager_icon.png"
     },
     {
       "id": "mtmanagercanary",
       "name": "MT Manager Canary",
+      "packageName": "bin.mt.plus.canary",
       "versionName": "2.14.5-clone",
       "versionCode": 24011893,
       "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/mtmanagercanary-v1.0/MT_2.14.5-clone_MOD-V3-PREVIEW.apk",
       "type": "apk",
+      "typeApp": "tools",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/MTManagerCanary_icon.png"
     },
     {
       "id": "termux",
       "name": "Termux",
+      "packageName": "com.termux",
       "versionName": "0.118.3",
       "versionCode": 1002,
       "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/termux-v1.0/termux-app.apk",
       "type": "apk",
+      "typeApp": "tools",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/termuxIconPng.png"
     }
   ]
