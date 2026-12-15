@@ -54,6 +54,17 @@
       "type": "apk",
       "typeApp": "tools",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/termuxIconPng.png"
+    },
+    {
+      "id": "autoclicker",
+      "name": "Auto Clicker",
+      "packageName": "com.truedevelopersstudio.automatictap.autoclicker",
+      "versionName": "2.3.0",
+      "versionCode": 93,
+      "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/autoclicker-v1.0/Auto.Clicker.v2.3.0.Premium.apk",
+      "type": "apk",
+      "typeApp": "tools",
+      "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/autoclickIcon.png"
     }
   ]
 }
