@@ -23,12 +23,23 @@
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/Roblox_icon.png"
     },
     {
+      "id": "robloxglobaldeltax",
+      "name": "Roblox Global Delta X",
+      "packageName": "com.roblox.clientDelta",
+      "versionName": "2.750.2046",
+      "versionCode": 25104,
+      "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/robloxglobaldeltax-v1.0/Delta-2.750.2046-03_clone.apk",
+      "type": "apk",
+      "typeApp": "games",
+      "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/Roblox_icon.png"
+    },
+    {
       "id": "mtmanager",
       "name": "MT Manager",
       "packageName": "bin.mt.plus",
-      "versionName": "2.26.8",
-      "versionCode": 26081193,
-      "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/mtmanager-v1.0/MT2.26.9.apk",
+      "versionName": "2.26.12",
+      "versionCode": 26120347,
+      "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/mtmanager-v1.0/MT2.26.12.apk",
       "type": "apk",
       "typeApp": "tools",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/MTManager_icon.png"
@@ -65,6 +76,17 @@
       "type": "apk",
       "typeApp": "tools",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/autoclickIcon.png"
+    },
+    {
+      "id": "ovpnspider",
+      "name": "OvpnSpider Proxy",
+      "packageName": "com.ovpnspider",
+      "versionName": "8.2",
+      "versionCode": 90,
+      "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/ovpnspider-v1.0/OvpnSpider8.2.apkm",
+      "type": "apkm",
+      "typeApp": "tools",
+      "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/OvpnSpider.png"
     }
   ]
 }
