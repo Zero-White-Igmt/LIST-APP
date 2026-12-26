@@ -24,7 +24,7 @@
     },
     {
       "id": "robloxglobaldeltax",
-      "name": "Delta X",
+      "name": "Roblox Global Delta X",
       "packageName": "com.roblox.clientDelta",
       "versionName": "2.750.2046",
       "versionCode": 25104,
@@ -87,6 +87,17 @@
       "type": "apkm",
       "typeApp": "tools",
       "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/OvpnSpider.png"
+    },
+    {
+      "id": "sqliteeditor_26",
+      "name": "SQLite Editor",
+      "packageName": "com.speedsoftware.sqleditor",
+      "versionName": "2.5.4",
+      "versionCode": 26,
+      "url": "https://github.com/Zero-White-Igmt/LIST-APP/releases/download/sqliteeditor-v1.0/SQLiteEditor_2.5.4.apk",
+      "type": "apk",
+      "typeApp": "tools",
+      "iconUrl": "https://raw.githubusercontent.com/Zero-White-Igmt/LIST-APP/main/SQLite_Icon.png"
     }
   ]
 }
